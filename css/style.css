@@ -1,0 +1,1020 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(../images/istockphoto-1432965103-640x640.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    perspective: 1000px;
+
+}
+.thebar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+.bar1,.bar2{
+    font-size: 18px;
+    height: 25px;
+
+}
+.bar1{
+    margin-top: 10px;
+    margin-left: 40px;
+}
+.bar1 a, .bar2 a i{
+
+    margin: 0px 0px 20px 25px;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 1px 1px rgb(187, 0, 212);   
+}
+.bar1 a{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+}
+.bar1 a , .bar2 a{
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    position: relative;  
+}
+.bar2 .ico{
+    position: relative;
+}
+.bar1 a::before,.bar1 a::after ,.bar2 a::before,.bar2 a::after , .bar2 .ico a::before,.bar2 .ico a::after{
+    content: "";
+    width: 2px;
+    height: 0;
+    background: rgb(255, 255, 255);
+    position: absolute;
+    transition: 1s;
+}
+ .bar1 a::before, .bar2 a::before{
+    left: -12px;
+    bottom: 0;  
+}
+.bar2 .ico:before{
+    left: 15px;
+    bottom: 0; 
+}
+.bar1 a::after , .bar2 a::after{
+    right: -10px;
+    top: 0;  
+}
+.bar2 .ico::after{
+    right: -12px;
+    top: 0;  
+}
+.bar1 a:hover::before,.bar1 a:hover::after, .bar2 a:hover::before,.bar2 a:hover::after, .bar2 .ico:hover::before,.bar2 .ico:hover::after{
+    height:100%;
+}
+.bar2{
+    margin-top: 10px;
+    margin-right: 40px;
+}
+.bar2 .ico:hover i{
+    color:  rgb(187, 0, 212);
+    transform: rotateY(180deg);
+    text-shadow: 2px 1px 1px rgb(238, 232, 241); 
+}
+.bar2 a{
+    margin: 0px 0px 0px 25px;
+    color: rgb(255, 255, 255);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    text-shadow: 2px 1px 1px rgb(187, 0, 212); 
+    z-index: 2000;
+}
+.bar2 .ico{
+    margin: 0px 0px 0px 5px;
+}
+.line1{
+    color: rgb(187, 0, 212);
+    margin-top: 3px;
+}
+.header{
+    background-color: rgba(0, 0, 0, 0.479);
+    width:93%;
+    height: 65px;
+    margin: auto;
+}
+.line2{
+    width: 100%;
+    margin-top: -30px;
+}
+.header-img{
+    width: 110px;
+    height: 70px;
+    float: left;
+    margin-left: 20px;
+    margin-top: -3px;
+}
+.header-right{
+    display: inline;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;           
+    padding-top: 20px;   
+}
+.header-right .links .hoveer{
+    color: rgb(168, 164, 168);
+    text-shadow: none;
+    font-size: 23px;
+    font-weight: bold;
+    transition: 1s;    
+}
+.header-right .links .hoveer:hover{
+    color: rgb(255, 255, 255); 
+    text-shadow: 3px 2px 2px rgb(187, 0, 212);
+    
+}
+.icons a:hover i{
+    color : rgb(187, 0, 212);
+    text-shadow: 2px 1px 1px rgb(238, 232, 241); 
+}
+.links{
+    margin-left: 250px;
+}
+.links .hoveer{
+    margin-left: 20px;
+    font-size: 21px;
+    z-index: 2000;
+    position: relative;
+}
+.links .hoveer:after, .links .hoveer:before{
+    position: absolute;
+    transition: 1s;
+    content: "";
+}
+.links .hoveer:before{
+    bottom: -9px;
+    left: -8%;
+    width: 0;
+    height: 100%;
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+    visibility: hidden;
+    opacity: 0;
+    padding: 3px 2px 3px 2px;   
+}
+.links a.hoveer:after{
+    top:0;
+    right: -4px;
+    width: 100%;
+    height: 0;
+    border-right: 2px solid white;
+    border-left: 2px solid white;
+    visibility: hidden; 
+    opacity: 0;
+    padding: 3px 2px 3px 2px;
+}
+ .links .hoveer:hover:before{
+    width:107%;
+    visibility: visible;
+    opacity: 1;
+}
+.links .hoveer:hover:after{
+    height: 106%;
+    visibility: visible;
+    opacity: 1;
+}
+.links .hoveer ,.icons a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 1px 1px rgb(187, 0, 212); 
+    z-index: 2000;  
+}
+.bell{
+    position: relative;
+}
+ .bell::after{
+    content: "2";
+    width: 20px;
+    height: 20px;
+    background: rgb(187, 0, 212);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    line-height: 20px;
+    text-align: center;
+    border-radius: 50%;
+    position: absolute;
+    transition: 0.5s;
+    left: 10px;
+    top: -10px;
+}
+.bell:hover::after{
+    top: -15px;
+}
+.game-dropdown .arrow{
+    font-size: 15px;
+}
+.links .game-dropdown{
+    position: relative;
+    z-index: 10;
+    display: inline;
+}
+.links .game-dropdown .dropdown{
+    width: 280px;
+    padding: 15px;
+    display: flex;
+    background: #d6c2ee;
+    justify-content: space-between;
+    position: absolute;
+    top: 50px;
+    left: -100%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 2px rgb(187, 0, 212);
+    transition: 1s;
+    visibility: hidden;
+    opacity: 0;
+    transform: scale(0,0);
+    z-index: 5;
+}
+.links .game-dropdown:hover .dropdown{
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1,1);
+}
+.links .game-dropdown li{
+    display: block;
+}
+.left li a{
+    float: left;
+}
+.right li a{
+    float: right;
+}
+.right li a,.left li a {
+    font-size: 18px;
+    margin:6px 0;
+    text-shadow: none;
+    color: rgb(70, 67, 70);
+    text-decoration: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    transition: 0.3s;
+}
+ul .first{
+    color: rgb(187, 0, 212);
+    text-shadow: 2px 1px 1px rgba(187, 0, 212, 0.479);
+    font-size: 25px;
+}
+.right li a:hover, .left li a:hover{
+    color: rgb(254, 253, 255);
+    text-shadow: 2px 1px 1px rgb(187, 0, 212);
+    transform: scale(1.05, 1.05);
+}
+.icons a{
+    margin-left: 20px;
+    font-size: 22px;
+    z-index: 2000;
+}
+.icons{
+    text-align: right;
+    margin-right: 30px;
+}
+
+.home-back{
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 100vh;
+}
+.home-prompt{
+    width: 100%;
+    height: 31px;
+    margin: auto;
+    background-color: rgba(84, 77, 90, 0.705);
+    color: rgb(255, 247, 247);
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-style: normal;
+    text-shadow: 2px 1px 1px rgb(187, 0, 212); 
+}
+.home-prompt a{
+color: rgb(255, 255, 255);
+transition: 0.5s;
+}
+.home-prompt a:hover{
+    letter-spacing: 3px;
+}
+.home-img{
+    height: 590px;
+    width: 600px;
+    /* margin-top: -10px; */
+    float: right;
+    margin: -5px 60px 0 0;
+    opacity: 0.7;
+}
+.home-back{
+    position: relative;
+}
+.span-home{
+    font-family: "Italianno", cursive;
+    font-size: 35px;
+    top: 50%;
+    left: 20%;
+    font-weight: bold;
+    font-style: normal;
+    color: white;
+    text-shadow: 2px 1px 1px rgb(187, 0, 212);     
+    transform: translate(-50% , -50%) ;
+    position: absolute;
+}
+.header-home{
+    transform: translate(-50% , -50%) ;
+    top: 57%;
+    left: 20%;
+    margin-top: 30px;
+    position: absolute;
+    font-size: 50px;
+    color: white;
+    text-shadow: 2px 1px 1px rgb(187, 0, 212);  
+}
+.p-home{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 19px;
+    font-weight: bold;
+    font-style: normal;
+    color: white;
+    text-shadow: 2px 1px 1px rgb(187, 0, 212);     
+    transform: translate(-50% , -50%) ;
+    top: 77%;
+    left: 23%;
+    position: absolute;
+    width: 450px;
+}
+
+.home-but{
+    background-color: white;
+    color:  rgb(187, 0, 212);
+    text-shadow: 2px 1px 1px rgb(0, 0, 0);
+    height: 60px;
+    width: 150px;
+    font-size: 23px;
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transform: translate(-50% , -50%) ;
+    top: 93%;
+    left: 18%;
+    position: absolute;
+    box-shadow: 3px 2px 2px 1px  rgb(39, 1, 44);
+
+}
+.home-but:hover{
+    background-color: rgba(167, 0, 189, 0.829);
+    color: aliceblue;
+    box-shadow: 3px 3px 3px 1px rgba(255, 253, 253, 0.356);
+    text-shadow: 3px 2px 2px rgb(0, 0, 0);
+}
+.sections{
+    margin:100px 20px 0px 20px ;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.sections .div{
+    width: 25%;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+    
+}
+.sections .div:after{
+    content: "";
+    width: 100%;
+    height: 30%;
+    background-image: linear-gradient(to top,#000000,#0000000e);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+.sections div img{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+.sections div:hover img{
+    transform: scale(1.07);
+}
+.sections  div .content1{
+    width: 100%;
+    height: 30%;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+    transform: translateY(100px);
+    transition: 1s;
+}
+.sections  div:hover .content1{
+    transform: translateY(60px);
+
+}
+
+.sections  div .content1 p{
+    color:rgb(255, 255, 255);
+    text-shadow: 2px 1px 1px  rgb(187, 0, 212); 
+    margin: 0px 0px 30px 0px;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+}
+.sections  div .content1 a{
+    color: rgb(255, 255, 255);
+    /* text-shadow: 2px 1px 1px rgb(255, 255, 255);  */
+    font-size: 18px;
+    font-weight: bold;
+    padding-bottom: 3px;
+    border-bottom: 3px solid #dac7f0;
+    text-decoration: none;
+    
+}
+.content1 a:hover{
+    letter-spacing: 1px;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 1px rgb(187, 0, 212);
+}
+.trending{
+    margin-top: 200px;
+}
+.header-trend{
+    display: flex;
+    justify-content: space-between;  
+}
+.header-trend h2{
+    text-align: left;
+    color: aliceblue;
+    text-shadow: 4px 3px 2px rgb(187, 0, 212);
+    font-size: 32px;
+    font-family:Arial, Helvetica, sans-serif
+
+}
+.header-trend a{
+    text-align: right;
+    color: rgb(156, 156, 156);
+    text-shadow: 1px 1px 2px rgba(255, 253, 255, 0.562);
+    font-family:Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 40px;
+    
+
+}
+.navs .high{
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 1px 2px rgb(187, 0, 212);
+}
+.line3{
+    width: 110px;
+    height: 6px;
+    background-color: white;
+    margin-top: 10px;
+    float: right;
+    margin-right: 190px;
+}
+.line4{
+    margin-top: 16px;
+}
+
+.sec-hot-games, .recommednded-sec{
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+
+}
+.sec-hot-games .div, .recommednded-sec .con{
+    margin: 0.5%;
+    height: 400px;
+    width: 20%;
+    }
+.sec-hot-games .div img {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    visibility: hidden;
+    transform: rotateY(90deg);
+    transition: 0.5s;
+    z-index: 1;
+}
+.sec-hot-games .div:hover img{
+    transform: rotateY(0deg);
+    visibility: visible;   
+}
+
+.recommednded-sec .con .div {
+    overflow: hidden;
+    height: 400px;
+}
+.recommednded-sec .div img{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    visibility: hidden;
+    transform: translateY(-300px);
+    transition: 2s;
+    opacity: 0;
+}
+.recommednded-sec .div:hover img{
+    transform: translate(0);
+    visibility: visible;
+    opacity: 1;
+}
+div .hot-icon{
+    position: absolute;
+    visibility: hidden;
+    font-size: 28px;
+    display: flex;
+    justify-content: space-evenly;
+    opacity: 0;
+    transform: translateY(40%);
+    transition: 2s;
+    z-index: 3;
+    margin-left: 70px;
+    height: 40px;
+    width: 150px;
+    background-color: #fffefd;
+    color: #bb00d4;
+    margin-top: -80px;
+}
+.sec-hot-games .div:hover .hot-icon , .recommednded-sec .div:hover .hot-icon {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0); 
+}
+.sec-hot-games .div .hot-icon a i ,.recommednded-sec .div .hot-icon a i {
+    padding-top: 7px;
+    
+}
+.sec-hot-games .div .hot-icon a , .recommednded-sec .div .hot-icon a {
+    width: 33.333%;
+    transition: 0.5s;
+}
+.sec-hot-games .div .hot-icon a:hover ,.recommednded-sec .div .hot-icon a:hover {
+    background-color:rgb(114, 1, 158); 
+    color: white;
+    
+}
+.sec-hot-games .div:hover .aa1 ,.recommednded-sec .con:hover .aa1{
+    color: #ffffff;
+    text-shadow: 2px 1px 2px rgb(156, 141, 173);
+    z-index: 30;
+}
+
+.sec-hot-games .div , .recommednded-sec .con{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+
+.sec-hot-games .div1{
+    background-image: url(../images/71Uggk1wf3L._AC_UF894\,1000_QL80_.jpg);
+}
+.sec-hot-games .div2{
+    background-image: url(../images/Untitled-design-2024-09-17T163546.526.webp);
+}
+.sec-hot-games .div3{
+    background-image: url(../images/81jcIF9w9YL.jpg);
+}
+.sec-hot-games .div4{
+    background-image: url(../images/125320.webp);
+}
+
+.recommednded-sec .con1{
+    background-image: url(../images/forzah5-cover.png);
+}
+.recommednded-sec .con2{
+    background-image: url(../images/EGS_ItTakesTwo_Hazelight_S2_1200x1600-5c82de2d2e21a841dd06ec27e082777e_1200x1600-5c82de2d2e21a841dd06ec27e082777e.jpeg);
+}
+.recommednded-sec .con3{
+    background-image: url(../images/Hogwarts_legacyboxart.svg.png);
+}
+.recommednded-sec .con4{
+    background-image: url(../images/Stardew\ Valley.png);
+}
+
+.sec-hot-games .i1 , .sec-hot-games .i2{
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 1px 2px rgb(171, 7, 221);
+    font-size: 40px;
+    margin-top: 200px;
+}
+.sec-hot-games .i1{
+    text-align: left;
+    margin-left: 30px ;
+}
+.sec-hot-games .i2{
+    text-align: right;
+    margin-right: 20px;
+}
+.sec-hot-games .aa1 , .recommednded-sec .aa1{
+    color: #a5a2a2;
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 60px;
+    
+    
+}
+.sec-hot-games .price , .recommednded-sec .price{
+    color: #ffffff;
+    font-size: 16px;
+    margin-top:10px;
+    font-family:Arial, Helvetica, sans-serif;    
+    word-spacing: 25px;
+}
+.feedback{
+    width: 100%;
+    height: 400px;
+    background-color: #000000;
+    margin-top: 200px;
+}
+.feedback h2{
+    text-align: center;
+    color: aliceblue;
+    text-shadow: 4px 3px 2px rgb(187, 0, 212);
+    font-size: 32px;
+    font-family:Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+    margin-bottom: 50px;
+}
+.content-p{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.content-p .i1 ,.content-p .i2 {
+    color: white;
+    font-size: 30px;
+    margin-top: 70px;
+    text-shadow: 2px 1px 2px rgb(187, 0, 212);
+}
+.content-p .i1{
+    text-align: left;
+    padding-left: 160px;
+
+}
+.content-p .i2{
+    text-align: right;
+    padding-right: 160px;
+
+}
+
+.feedback p{
+    color:rgb(211, 211, 211);
+    text-shadow: 1px 2px 2px rgb(187, 0, 212);
+    font-size: 24px;
+    width: 600px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.img-feedback{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    margin-left: 480px;
+
+}
+.img-feedback img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+
+    
+}
+.info {
+    margin-top: 20px;
+    margin-left: -50px;
+
+}
+.info p{
+    color:rgb(218, 216, 216);
+    text-shadow: 1px 2px 2px rgb(187, 0, 212);
+}
+.info .p1{
+    font-size: 20px;
+    
+}
+.info .p2{
+    font-size: 15px;
+}
+.recommended{
+    margin-top: 200px;
+}
+.head-rec{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 1px 2px rgb(187, 0, 212);
+    font-size: 30px;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.recommednded-sec .i1 , .recommednded-sec .i2{
+    color:rgb(255, 255, 255) ;
+    text-shadow: 2px 1px 2px rgb(187, 0, 212);
+    font-size: 40px;
+    margin-top: 200px;
+}
+.recommednded-sec .i1{
+    text-align: left;
+    margin-left: 30px ;
+}
+.recommednded-sec .i2{
+    text-align: right;
+    margin-right: 20px;
+}
+.news{
+    margin-top: 200px;
+    text-align: center;
+    width: 100%;
+    height: fit-content;
+    background-color: #000000;
+
+}
+.news h2{
+    color: aliceblue;
+    text-shadow: 4px 3px 2px rgb(187, 0, 212);
+    font-size: 32px;
+    font-family:Arial, Helvetica, sans-serif;   
+    margin: 40px 0px;
+}
+.news-section{
+    display: flex;
+    justify-content: space-evenly;
+}
+.news-section .divs{
+    height: 650px;
+    width: 23%;
+    margin: 0.5;
+}
+.divs img{
+    height: 380px;
+    width: 100%; 
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+.divs img:hover{
+    transform: scale(1.05);
+}
+.divs:hover .link1{
+    color: rgb(255, 255, 255);
+    text-shadow: 4px 3px 2px rgb(136, 14, 136);
+
+}
+.content-news{
+    text-align:left;
+    line-height: 40px;
+}
+.content-news .p1{
+    color: #acabab;
+    text-shadow: 4px 3px 2px rgb(136, 14, 136);
+    font-size: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.content-news .link1{
+    color: rgb(177, 177, 177);
+    text-shadow: none;
+    font-size: 25px;
+    text-decoration: none;
+}
+.content-news .p2{
+    color: rgb(230, 230, 230);
+    text-shadow: none;
+    font-size: 16px;
+    text-decoration: none;
+    line-height: 23px;
+    margin: 10px 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.content-news .link2{
+    color: rgb(175, 173, 175);
+    text-shadow:none;
+    font-size: 23px;
+    display: inline-block;
+    transition: 0.2s;
+    
+}
+.content-news .link2:hover{
+    transform: scale(1.1, 1.1);
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 2px rgb(136, 14, 136);;
+}
+
+.iconss{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 150px;
+    text-align: center;
+    height: 20px;
+}
+.iconss div div {
+    line-height: 40px;
+    height: 50px;
+    width: 130px;
+    transform: translateX(5%);
+    overflow: hidden;
+    position: relative;
+}
+.iconss div .icoo1{
+    transform: translateY(0);
+    z-index: 1;
+    font-size: 50px;
+    width: 1px;
+    height: 35px;
+    transition: 0.2s;
+}
+.iconss div .icoo2 {
+    transform: translateY(70px);
+    position: absolute;
+    z-index: 2;
+    width: 1px;
+    color: white;
+    text-shadow: 2px 2px 1px purple;
+    height: 35px;
+    font-size: 50px;
+    transition: 0.2s;  
+}
+.iconss div:hover  div .icoo1{
+    transform: translateY(-70px);
+    
+}
+.iconss div:hover div .icoo2 {
+    transform: translateY(0px);
+    
+}
+.iconss div i{
+    color: rgb(139, 141, 143);
+    font-size: 40px;
+    transition: 1px;
+    height: 100%;
+}
+.iconss div .p1-icon{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    text-shadow: 2px 1px 1px rgb(223, 26, 223);
+    margin-top: 10px;
+}
+.iconss div .p2-icon{
+    color: rgb(146, 145, 145);
+    font-size: 16px;
+    text-shadow: 2px 1px 1px rgb(110, 16, 110);
+    margin-top: 6px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.footer{
+    height: 500px;
+    width: 100%;
+    margin-top: 200px;
+    background: linear-gradient(to left,#1c0130d7,#000000e3,#140222d2,#000000d8,#170127e1);
+}  
+.search-icon{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+    margin-bottom: 10px;
+} 
+.search-icon div .p-ico-1{
+    color: white;
+    text-shadow: 3px 3px 2px rgb(167, 0, 167);
+    font-size: 27px;
+    margin-top: -20px;
+    margin-bottom: 20px;
+
+}
+.search-icon div .p-ico-2{
+    color: white;
+    text-shadow: 2px 2px 2px rgb(109, 8, 109);
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.search-icon div form input{
+    height: 50px;
+    width: 400px;
+    font-size: 19px;
+    border: none;
+    padding-left: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.search-icon div form button{
+    height: 51px;
+    width: 150px;
+    border: none;
+    color: white;
+    margin-left: 3px;
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(255, 0, 0);
+    transition: 0.2s;
+}
+.search-icon div form button:hover{
+    transform: scale(1.05 , 1.05);
+}
+.footer-icons{
+    margin-right: 70px;
+    margin-top: 15px;
+}
+.search-icon .footer-icons i{
+    color: gray;
+    font-size: 26px;
+    margin-right: 10px;
+    transition: 0.2s;
+}
+.search-icon .footer-icons i:hover{
+    transform: scale(1.1,1.1);
+    color: white;
+    text-shadow: 2px 2px 2px purple;
+}
+.line7{
+    width: 85%;
+    margin: 25px 0px 20px 60px;
+    height: 1px;
+    background-color: #6400a7;
+    border: none;
+
+}
+.quik-link{
+    display: flex;
+    justify-content: space-evenly;
+}
+.quik-link .image-div img{
+    height: 120px;
+    width: 120px;
+    margin-top: -20px;
+    float: left;
+
+}
+.quik-link .image-div p{
+    color: #c97b07;
+    text-shadow: 2px 2px 2px rgb(172, 8, 172);
+    font-size: 27px;
+    margin-top: 26px;
+    margin-left: -26px;
+    float: left;
+}
+.quik-link p{
+    color: white;
+    text-shadow: 1px 2px 2px rgb(214, 30, 214);
+    font-size: 19px;
+    margin-bottom: 40px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.quik-link  a {
+    display: block;
+    color: rgb(156, 154, 154);
+    font-size: 16px;
+    line-height: 34px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.quik-link  a:hover{
+    transform: scale(1.1 , 1.1);
+    color: white;
+    text-shadow: 1px 2px 2px rgb(214, 30, 214);
+    text-decoration: underline;
+}
+.last-p{
+    color: rgb(122, 122, 122);
+    font-size: 15px;
+    text-align: center;
+    margin: 30px 0px 30px 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;  
+}
+.last-p a{
+    color: red;
+    transition: 0.3s;
+    text-decoration: none;
+    
+}
+.last-p i{
+    animation:heart  0.6s linear infinite alternate-reverse;
+    margin: 0px 2px;
+}
+@keyframes heart {
+    0%{
+        color: rgb(51, 12, 12);
+        transform: scale(1);
+    }
+    100%{
+        color: rgb(255, 0, 0);
+        transform: scale(1.3);
+    }
+}
+.last-p a:hover{
+    letter-spacing: 2px;
+    text-decoration: underline;
+}
